@@ -1,0 +1,22 @@
+{
+  "name": "kai6iu-b2b-apis",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ & TypeScript SDK for 20 live RapidAPI B2B APIs (SEC EDGAR XBRL, Crypto Arbitrage, URL-to-Markdown, LLM PII Redactor, Email MX/DMARC, Domain RDAP, Weather/AQI/Quakes, Remote Jobs, SEO, OSV CVE, Barcode/FDA & more).",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["rapidapi", "sec-edgar", "url-to-markdown", "pii-redaction", "crypto-arbitrage", "email-validation", "whois-rdap", "seo-audit", "weather-api", "remote-jobs", "typescript", "sdk"],
+  "homepage": "https://kai6iu-api-directory.pages.dev/",
+  "repository": "https://github.com/Kai6Iu/kai6iu-b2b-apis-js",
+  "license": "MIT"
+}
